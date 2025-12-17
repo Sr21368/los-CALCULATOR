@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+.calculator {
+  width: 360px;
+  padding: 20px;
+}
+
+.display {
+  height: 120px;
+  color: white;
+  font-size: 64px;
+  font-weight: 300;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 10px;
+  background: #000;
+  border-radius: 20px;
+}
+
+#display {
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+#displayText {
+  display: inline-block;
+  white-space: nowrap;
+  transform-origin: right center;
+  transition: transform 0.1s linear;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* General button */
+.btn {
+  width: 72px;
+  height: 72px; /* perfect circle */
+  font-size: 32px;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.1s, filter 0.1s;
+  border-radius: 50%;
+}
+
+/* Number buttons */
+.btn.dark {
+  font-size:33px; 
+  background: #303030;
+  color: white;
+}
+
+/* Bottom row tweaks */
+.btn.zero {
+  grid-column: span 1; /* can adjust width if you want bigger 0 later */
+}
+
+.btn.bottom-left,
+.btn.bottom-right {
+  background: #303030;
+  color: white;
+}
+
+/* Light gray buttons (AC, Delete, %, etc) */
+.btn.gray {
+  font-size:30px;
+  background: #616161;
+  color: white;
+}
+
+/* Operator buttons */
+.btn.orange {
+  font-size:43px;
+  background: #ff9100;
+  color: white;
+}
+
+/* Press animation */
+.btn:active,
+.btn.active-temp {
+  transform: scale(0.95);
+  filter: brightness(1.4);
+}

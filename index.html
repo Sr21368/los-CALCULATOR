@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iOS 26.1 Calculator</title>
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+      <span id="display">
+        <span id="displayText">0</span>
+      </span>
+    </div>
+   
+
+    <div class="buttons">
+      <!-- Top row -->
+      <button class="btn gray">&#9003;</button> <!-- Delete/backspace -->
+      <button class="btn gray">AC</button>      <!-- AC -->
+      <button class="btn gray">%</button>       <!-- Percent -->
+      <button class="btn orange">÷</button>     <!-- Divide -->
+
+      <!-- Numbers -->
+      <button class="btn dark">7</button>
+      <button class="btn dark">8</button>
+      <button class="btn dark">9</button>
+      <button class="btn orange">×</button>
+
+      <button class="btn dark">4</button>
+      <button class="btn dark">5</button>
+      <button class="btn dark">6</button>
+      <button class="btn orange">−</button>
+
+      <button class="btn dark">1</button>
+      <button class="btn dark">2</button>
+      <button class="btn dark">3</button>
+      <button class="btn orange">+</button>
+
+      <!-- Bottom row (iOS style) -->
+      <button class="btn dark bottom-left">+/_</button>
+      <button class="btn dark zero">0</button>
+      <button class="btn dark bottom-right">.</button>
+      <button class="btn orange">=</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
